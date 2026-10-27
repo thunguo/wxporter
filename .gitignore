@@ -1,0 +1,32 @@
+# Local data and exports (may contain private conversations or keys).
+*.db
+*.db-*
+*.kvdb
+*.kvdb-*
+*.json
+*.jsonl
+*.log
+*.silk
+*.wav
+*.pcm
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.dat
+*.app/
+*.disabled/
+assets/
+chat_history*/
+private*/
+work/
+INCOMPLETE
+
+# Python and local environment artifacts.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
